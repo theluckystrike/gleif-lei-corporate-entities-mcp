@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/gleif-lei-corporate-entities-mcp",
+  "title": "GLEIF LEI Global Corporate Entities & KYB MCP",
+  "description": "Live GLEIF Legal Entity Identifier (LEI) search, KYB records, parent-child ownership trees, and ISIN/BIC lookups.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/gleif-lei-corporate-entities-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://mcpstamp.com/free-servers/gleif-lei-corporate-entities-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gleif-lei-corporate-entities-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
