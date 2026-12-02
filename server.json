@@ -3,12 +3,12 @@
   "name": "io.github.theluckystrike/gleif-lei-corporate-entities-mcp",
   "title": "GLEIF LEI Global Corporate Entities & KYB MCP",
   "description": "Live GLEIF LEI corporate search, KYB records, ownership hierarchies, and ISIN or BIC lookups.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/gleif-lei-corporate-entities-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://mcpstamp.com/free-servers/gleif-lei-corporate-entities-mcp/",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/gleif-lei-corporate-entities-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
